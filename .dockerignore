@@ -1,0 +1,17 @@
+.git
+.github
+.vscode
+.idea
+target
+frontend
+node_modules
+.env
+.env.\*
+_.log
+_.pem
+_.key
+_.p12
+_.jks
+\*\*/application-local._
+README.md
+schema.sql
