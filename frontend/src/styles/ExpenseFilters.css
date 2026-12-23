@@ -1,0 +1,129 @@
+.filter-card {
+  background: #112238;
+  border: 1px solid #294158;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 30px;
+}
+
+.filter-card h2 {
+  color: #ffffff;
+  font-size: 21px;
+  margin: 0 0 24px;
+}
+
+.filter-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 20px;
+  align-items: end;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.filter-group label {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.filter-group select,
+.filter-group input {
+  width: 100%;
+  box-sizing: border-box;
+  background: #0b192b;
+  color: #ffffff;
+  border: 1px solid #354b63;
+  border-radius: 10px;
+  padding: 13px 15px;
+  font-size: 15px;
+  outline: none;
+  color-scheme: dark;
+  transition: 0.2s;
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.filter-group select {
+  cursor: pointer;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.apply-filter-btn,
+.reset-filter-btn {
+  padding: 13px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.apply-filter-btn {
+  background: #10b981;
+  color: #052e25;
+  border: 1px solid #10b981;
+}
+
+.apply-filter-btn:hover {
+  background: #34d399;
+}
+
+.reset-filter-btn {
+  background: transparent;
+  color: #cbd5e1;
+  border: 1px solid #475569;
+}
+
+.reset-filter-btn:hover {
+  background: #24364d;
+  color: #ffffff;
+}
+
+.apply-filter-btn:disabled,
+.reset-filter-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Tablet screen */
+@media (max-width: 1000px) {
+  .filter-form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+  .filter-card {
+    padding: 20px;
+  }
+
+  .filter-form {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .apply-filter-btn,
+  .reset-filter-btn {
+    flex: 1;
+  }
+}

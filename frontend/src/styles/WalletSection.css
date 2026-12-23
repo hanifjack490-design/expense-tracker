@@ -1,0 +1,203 @@
+.ws-panel,
+dialog.ws-dialog {
+  color: #f1f5f9;
+  font:
+    15px/1.45 "Segoe UI",
+    sans-serif;
+  color-scheme: dark;
+  overflow-wrap: anywhere;
+}
+.ws-panel {
+  margin: 0 0 32px;
+}
+.ws-panel h2,
+.ws-dialog h2,
+.ws-card h3 {
+  font-size: 21px;
+  margin: 0;
+}
+.ws-panel small,
+.ws-dialog small,
+.ws-dialog p {
+  color: #adc1d6;
+  font-size: 14px;
+}
+.ws-line,
+.ws-actions,
+.ws-card dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ws-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 305px), 1fr));
+  gap: 18px;
+  margin: 18px 0;
+}
+.ws-card {
+  min-width: 0;
+  border: 1px solid #30516a;
+  border-radius: 18px;
+  padding: clamp(16px, 2vw, 26px);
+  background: linear-gradient(115deg, #123844, #112238 68%);
+  font-variant-numeric: tabular-nums;
+}
+.ws-card > .ws-line:first-child {
+  margin-bottom: 20px;
+}
+.ws-badge {
+  padding: 4px 12px;
+  color: #70f5ce;
+  background: #104b45;
+  font-size: 13px;
+  border-radius: 20px;
+}
+.ws-badge.low {
+  background: #493320;
+  color: #ffd58d;
+}
+.ws-badge.closed {
+  background: #304157;
+  color: #dae6f5;
+}
+.ws-card strong {
+  display: block;
+  font-size: 30px;
+}
+.ws-card progress {
+  display: block;
+  width: 100%;
+  height: 10px;
+  margin: 14px 0 6px;
+  accent-color: #34d399;
+}
+.ws-card progress.low {
+  accent-color: #fbbf24;
+}
+.ws-card dl {
+  margin: 17px 0;
+  border-top: 1px solid #335269;
+  padding-top: 10px;
+}
+.ws-card dt {
+  color: #b4c7da;
+}
+.ws-card dd {
+  margin: 0;
+  font-weight: 600;
+}
+.ws-panel summary,
+.ws-source {
+  cursor: pointer;
+  color: #5eead4;
+}
+.ws-source {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  cursor: inherit;
+  overflow-wrap: anywhere;
+}
+.ws-actions button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #435c77;
+  background: #102035;
+  color: #e2e8f0;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+.ws-actions .ws-main {
+  background: #10b981;
+  color: #042e23;
+  border-color: #10b981;
+}
+.ws-actions .ws-danger {
+  background: #8b243b;
+  border-color: #c84260;
+  color: white;
+}
+.ws-actions button:hover {
+  filter: brightness(1.12);
+}
+.ws-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+dialog.ws-dialog {
+  box-sizing: border-box;
+  width: min(470px, 94vw);
+  max-width: 94vw;
+  max-height: 92dvh;
+  overflow: auto;
+  padding: clamp(18px, 4vw, 30px);
+  margin: auto;
+  border: 1px solid #395572;
+  border-radius: 20px;
+  background: #112238;
+}
+.ws-dialog::backdrop {
+  background: rgb(2 8 20 / 78%);
+}
+.ws-dialog form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px;
+  margin-top: 18px;
+}
+.ws-dialog label {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  font-weight: 600;
+  min-width: 0;
+}
+.ws-dialog input,
+.ws-dialog select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background: #091729;
+  color: #fff;
+  border: 1px solid #405874;
+  border-radius: 9px;
+  padding: 11px;
+  font:
+    16px "Segoe UI",
+    sans-serif;
+  margin: 0;
+  min-height: 44px;
+}
+.ws-dialog input:focus,
+.ws-dialog select:focus {
+  outline: 2px solid #34d399;
+}
+.ws-dialog .ws-actions {
+  margin-top: 6px;
+}
+.ws-dialog button {
+  flex: 1;
+}
+.ws-panel .ws-error,
+.ws-dialog .ws-error {
+  color: #ffafb9;
+}
+.ws-panel .ws-notice,
+.ws-dialog .ws-notice {
+  color: #70f5ce;
+}
+@media (max-width: 550px) {
+  .ws-panel .ws-actions {
+    width: 100%;
+  }
+  .ws-actions button {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+  }
+}

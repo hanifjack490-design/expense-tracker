@@ -1,0 +1,116 @@
+.expense-form-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 8, 20, 0.8);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.expense-form-card {
+  background: #112238;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid #294158;
+  color: white;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.expense-form-card h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.form-subtitle {
+  color: #94a3b8;
+  margin: 8px 0 25px;
+}
+
+.expense-form-card label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 18px 0 8px;
+}
+
+.expense-form-card input,
+.expense-form-card select {
+  width: 100%;
+  padding: 14px;
+  background: #081525;
+  color: white;
+  border: 1px solid #39516b;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  color-scheme: dark;
+}
+
+.expense-form-card input:focus,
+.expense-form-card select:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px #10b98125;
+}
+
+.expense-form-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.expense-form-actions button {
+  flex: 1;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.cancel-expense-btn {
+  background: transparent;
+  color: #cbd5e1;
+  border: 1px solid #39516b;
+}
+
+.cancel-expense-btn:hover {
+  background: #263b55;
+}
+
+.save-expense-btn,
+.add-expense-btn {
+  background: #10b981;
+  color: #052e25;
+  border: none;
+}
+
+.save-expense-btn:hover,
+.add-expense-btn:hover {
+  background: #34d399;
+}
+
+.add-expense-btn {
+  padding: 13px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.expense-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+@media (max-width: 480px) {
+  .expense-form-card {
+    padding: 22px;
+  }
+}

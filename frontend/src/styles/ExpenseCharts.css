@@ -1,0 +1,96 @@
+.et-charts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: 22px;
+  margin: 28px 0;
+  color: #f8fafc;
+}
+.et-charts article {
+  min-width: 0;
+  background: #112238;
+  border: 1px solid #294158;
+  border-radius: 20px;
+  padding: clamp(16px, 2vw, 28px);
+}
+.et-charts h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.et-charts article > p,
+.et-note {
+  color: #adbed3;
+  margin: 8px 0 18px;
+  font-size: 14px;
+}
+.et-donut {
+  position: relative;
+}
+.et-donut > div[aria-hidden="true"] {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  pointer-events: none;
+  color: #adbed3;
+  font-size: 13px;
+}
+.et-donut strong {
+  font-size: 28px;
+  color: #fff;
+}
+.et-charts ul {
+  margin: 12px 0 0;
+  padding: 0;
+}
+.et-charts li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #294158;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.et-charts li span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.et-charts li i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.et-charts li small {
+  color: #adbed3;
+}
+.et-scroll {
+  overflow-x: auto;
+}
+.et-charts summary,
+.et-note button {
+  color: #5eead4;
+  cursor: pointer;
+}
+.et-note button {
+  background: transparent;
+  border: none;
+  text-decoration: underline;
+}
+.et-tip {
+  padding: 10px 14px;
+  background: #081525;
+  color: #fff;
+  border: 1px solid #405b78;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.et-charts .recharts-tooltip-wrapper {
+  z-index: 2;
+}
+@media (max-width: 880px) {
+  .et-charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

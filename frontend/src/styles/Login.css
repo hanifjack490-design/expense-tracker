@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #071525, #123044);
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  background: #112238;
+  padding: 42px;
+  border-radius: 22px;
+  border: 1px solid #294158;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 36px;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: #10b981;
+  color: #052e25;
+  border-radius: 12px;
+  font-size: 26px;
+}
+
+.login-card h1 {
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: #a8b9cd;
+  margin: 0 0 30px;
+}
+
+.login-card label {
+  display: block;
+  margin: 20px 0 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #39516b;
+  background: #0b192b;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.login-card input:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px #10b98125;
+}
+
+.login-card input::placeholder {
+  color: #8295ad;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  padding-right: 70px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #34d399;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 28px;
+  background: #10b981;
+  color: #052e25;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.login-button:hover {
+  background: #34d399;
+}
+
+.login-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.error-message {
+  color: #fca5a5;
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 26px;
+  }
+}
+
+.switch-text {
+  text-align: center;
+  margin-top: 24px;
+  color: #a8b9cd;
+  font-size: 14px;
+}
+
+.switch-button {
+  background: transparent;
+  border: none;
+  color: #34d399;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.switch-button:hover {
+  text-decoration: underline;
+}
+
+.success-message {
+  color: #34d399;
+  font-size: 14px;
+  margin-top: 15px;
+}
